@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Kanit&weight=800&size=50&pause=1000&color=188EF7&vCenter=true&width=435&lines=Project%3A+OptiTool)](https://git.io/typing-svg)
 
-[![Version](https://img.shields.io/github/v/release/azzzxc1/optitool?color=%230567ff&label=Latest%20Release&style=for-the-badge)](https://github.com/azzzxc1/optitool/releases/latest)
+![Discontinued](https://img.shields.io/badge/Status-Discontinued-red?style=for-the-badge)
 ![Downloads](https://img.shields.io/github/downloads/azzzxc1/optitool/optitool_v5.0_WindowsEN.zip?label=Total%20Downloads&style=for-the-badge)
 [![License: MIT](https://img.shields.io/github/license/azzzxc1/optitool?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white&style=for-the-badge)](#)
