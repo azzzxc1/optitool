@@ -9,9 +9,12 @@
 
 </div>
 
-> [!CAUTION] **Project Discontinued**
+> [!CAUTION]
+> **Project discontinued.**
+>
 > OptiTool has been permanently discontinued. No further features, updates, maintenance, or official support will be provided.
-Earlier versions incorporated code from OptiJuegos without an explicit license. For this reason, the project is no longer officially distributed.
+>
+> Earlier versions incorporated code from OptiJuegos without an explicit license. For this reason, the project is no longer officially distributed.
 
 ---
 
