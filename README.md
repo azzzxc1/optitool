@@ -9,14 +9,15 @@
 
 </div>
 
-> [!WARNING]
-> **This project is no longer in active development.** The latest available version is [**5.0**](https://github.com/azzzxc1/optitool/releases/latest). No new features are planned, but maintenance updates may still be released.
+> [!CAUTION] **Project Discontinued**
+> OptiTool has been permanently discontinued. No further features, updates, maintenance, or official support will be provided.
+Earlier versions incorporated code from OptiJuegos without an explicit license. For this reason, the project is no longer officially distributed.
 
 ---
 
 ## About
 
-**OptiTool** is a lightweight, `.cmd`-based utility for optimizing and managing Windows systems. It provides a simple menu-driven interface with no installation dependencies beyond the script itself.
+**OptiTool** was a lightweight, `.cmd`-based utility for optimizing and managing Windows systems. It provides a simple menu-driven interface with no installation dependencies beyond the script itself.
 
 ### Features
 
@@ -54,10 +55,20 @@ OptiTool runs entirely from a simple `.cmd` interface. Each button in the menu c
 
 ## Credits
 
-The idea for OptiTool originated from **[OptiJuegos](https://optijuegos.net)**'s "Optimizar PC" tool, and the initial codebase was built on that foundation. Full credit and thanks to the OptiJuegos team for the original concept — find them on [Linktree](https://linktr.ee/optijuegos).
+The project originally began from **[OptiJuegos](https://optijuegos.net)**'s "Optimizar PC" tool, and the initial codebase was built on that foundation. 
+
+Looking back, I recognize that attribution alone does not replace permission to use someone else's code.
+
+Full credit and thanks to OptiJuegos — find them on [Linktree](https://linktr.ee/optijuegos).
 
 ---
 
 ## License
 
 Distributed under the **MIT License**. See [`LICENSE`](https://opensource.org/licenses/MIT) for details.
+
+---
+
+## Successor
+
+**Tweakrr** is planned as a spiritual successor to OptiTool, developed independently from scratch
